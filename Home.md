@@ -1,1 +1,1 @@
-Welcome to the 1Day wiki!
+학습 내용을 자유롭게 공유하는 wiki 입니다.
