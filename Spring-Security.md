@@ -180,3 +180,7 @@
     - 권한이 없으면 `AccessDeniedException`을 날립니다.
 - accessDecisionVoter
     - 접근하고자하는 자원의 승인과 거부를 판단합니다.
+
+### 참고
+https://bamdule.tistory.com/52
+https://gngsn.tistory.com/160#google_vignette
