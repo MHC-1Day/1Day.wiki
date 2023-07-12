@@ -182,5 +182,5 @@
     - 접근하고자하는 자원의 승인과 거부를 판단합니다.
 
 ## 참고
-https://bamdule.tistory.com/52
-https://gngsn.tistory.com/160#google_vignette
+* https://bamdule.tistory.com/52
+* https://gngsn.tistory.com/160#google_vignette
